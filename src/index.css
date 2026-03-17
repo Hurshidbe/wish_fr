@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200 dark:border-gray-700;
+  }
+  
+  body {
+    @apply bg-gradient-to-br from-purple-50 via-white to-yellow-50 min-h-screen;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .surprise-card {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl shadow-xl border border-purple-100 hover:shadow-2xl transition-all duration-300 hover:scale-105;
+    @apply dark:bg-gray-800/80 dark:border-gray-700 dark:hover:shadow-2xl;
+  }
+  
+  .dark-card {
+    @apply bg-gray-800 border-2 border-gray-600;
+  }
+  
+  .surprise-button {
+    @apply bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full font-semibold hover:from-purple-600 hover:to-pink-600 transform hover:scale-105 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .surprise-input {
+    @apply w-full px-4 py-3 rounded-xl border border-purple-200 focus:border-purple-400 focus:ring-2 focus:ring-purple-200 transition-all duration-200 bg-white/70 backdrop-blur-sm;
+    @apply dark:bg-gray-700/70 dark:border-gray-600 dark:text-white dark:focus:border-purple-400;
+  }
+  
+  .floating-animation {
+    @apply animate-float;
+  }
+  
+  .glow-effect {
+    @apply animate-glow;
+  }
+}
